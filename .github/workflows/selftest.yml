@@ -4,7 +4,7 @@ name: selftest
 on: push
 env:
   SELFTEST_REPO: davesienkowski/gsd-core
-  SELFTEST_SHA: af08b3d6a391a99cab747e97888bf26cbbca8d3d
+  SELFTEST_SHA: 463083eb3d5895f07b045efbe5e44f002ed3fe6e
 jobs:
   full-suite:
     runs-on: ubuntu-latest
